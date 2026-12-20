@@ -6,6 +6,8 @@ Verification package v1.0.0 for [Atsuo Sadahiro, Hexagon 2612.04524v1](https://h
 
 The paper compares minimax-regret purchase probabilities under fixed and adaptive sensor selection. This archive reproduces finite numerical checks, including bounds on the purchase gap. The asymptotic arguments require the mathematical proofs in the paper.
 
+Archived release: [Zenodo 10.5281/zenodo.25460184](https://doi.org/10.5281/zenodo.25460184)
+
 ## Reproduce
 
 Extract the ZIP. From the directory containing this file, use Python 3.9 or later with the standard library and assertions enabled. Tested with CPython 3.12.16.
